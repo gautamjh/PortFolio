@@ -1,127 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gautam-Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gautam Kumar Jha — Data, Backend &amp; AI</title>
+<meta name="description" content="Explore Gautam Kumar Jha’s work in data engineering, backend JavaScript, DevOps, Airflow and agentic AI. Run a sample pipeline or explore an AI agent workflow.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
 </head>
-
-<body>
-    <header>
-        <nav>
-            <div class="left">Gautam's Portfolio</div>
-            <div class="right"></div>
-            <ul>
-                <li><a href="./new.html">Practice-site</a></li>
-                <li><a href="https://github.com/purushottamjha24">Projects - github</a></li>
-                <li><a href="http://www.linkedin.com/in/purushottam-kumar-jha-0a1311202">contacts Me</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section class="firstsection">
-            <div class="leftsection">
-                My Name is <span class="nope">Gautam kumar jha</span>
-                <div>and I am a passionate</div>
-                <span id="element"></span>
-            </div>
-            <div class="rightsection">
-                <img src="pk.png">
-            </div>
-        </section>
-        <hr>
-        <section class="Secondsection">
-            <span class="pink">
-                Work I have done so far
-
-            </span>
-            <h1>Work Experience</h1>
-
-            <div class="Box">
-                <div class="vertical">
-                    <img class="image-top" src="html.png">
-                    <div class="vertical-title">
-                        HTML developer (2023-2024)
-                    </div>
-                    <div class="vertical-desc">
-                        FUll stack
-                    </div>
-                </div>
-
-                <div class="vertical">
-                    <img class="image-top" src="c++.png">
-                    <div class="vertical-title">
-                        C/C++ coding (2022-2024)
-                    </div>
-                    <div class="vertical-desc">
-                        leet code
-                    </div>
-                </div>
-                <div class="vertical">
-                    <img class="image-top" src="js.png">
-                    <div class="vertical-title">
-                        js (2023-2024)
-                    </div>
-                    <div class="vertical-desc">
-                        Amazon clonig
-                    </div>
-                </div>
-                <div class="vertical">
-                    <img class="image-top" src="fs.png">
-                    <div class="vertical-title">
-                        Full stack (2023-2024)
-                    </div>
-                    <div class="vertical-desc">
-                        Amazon clonig
-                    </div>
-                </div>
-
-
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer">
-            <div class="footer-first">
-                <h3>Gautam's Developer Portifolio</h3>
-            </div>
-            <div class="footer-second">
-                <ul>
-                    <li>Projects</li>
-                    <li>Contacts</li>
-                </ul>
-            </div>
-            <div class="footer-third">
-                <ul>
-                    <li>Projects</li>
-                    <li>Contacts</li>
-                </ul>
-
-            </div>
-            <div class="footer-fourth">
-                <ul>
-                    <li>Projects</li>
-                    <li>Contacts</li>
-                </ul>
-            </div>
-            <div class="footer-rights">
-                www.gautamjhaportfolio.com | All rights reserved </div>
-        </div>
-    </footer>
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-    <!-- Setup and start animation! -->
-    <script>
-        var typed = new Typed('#element', {
-            strings: ['Web developer', 'and a coder'],
-            typeSpeed: 50,
-        });
-    </script>
-</body>
-
-</html>
+<body id="top">
+<header><nav>
+<a class="logo" href="#top">gautam<span>.</span></a>
+<a href="#lab">Playground</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+<a class="outline" href="https://github.com/gautamjh">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="copy">
+<div class="kicker"><i></i> Data &amp; backend engineer</div>
+<h1>Gautam<br>Kumar Jha<span>.</span></h1>
+<p>I build data pipelines, JavaScript backends, and automated deployments. I also explore how AI agents use tools to solve problems.</p>
+<div class="actions"><a class="primary" href="#lab">Try the playground ↓</a><a href="#experience">My experience ↗</a></div>
+</div>
+<button id="motion" aria-label="Pause animation">Ⅱ</button>
+</section>
+<section id="lab">
+<div class="title"><h2>Interactive playground<span>.</span></h2><small>Browser simulation</small></div>
+<div class="panel">
+<div class="bar">
+<div class="tabs"><button aria-pressed="true" id="dag"><svg viewBox="0 0 24 24" class="pin" aria-hidden="true"><path fill="#52dbbf" d="M12 12 1 6Q10 -2 12 12"/><path fill="#ff7252" d="M12 12 18 1Q26 10 12 12"/><path fill="#67acff" d="M12 12 23 18Q14 26 12 12"/><path fill="#ffc356" d="M12 12 6 23Q-2 14 12 12"/></svg>Airflow DAG</button><button aria-pressed="false" id="agent"><b>✧</b> AI Agent</button></div>
+<div class="actions"><button id="reset" title="Reset demo" aria-label="Reset demo">↺</button><button class="primary" id="run">▶ Run DAG</button></div>
+</div>
+<div class="workspace">
+<div class="settings"><label for="scenario"></label><select id="scenario"></select><output id="status"></output></div>
+<div id="graph"></div>
+<p id="detail"></p>
+</div>
+<div class="console"><div class="kicker">Run log</div><div id="log" role="log"></div></div>
+</div>
+</section>
+<section id="experience">
+<h2>Experience<span>.</span></h2>
+<details open><summary>Data engineering &amp; Apache Airflow</summary><p>I build pipelines that collect and clean data for analysis. I use Airflow to schedule jobs, manage dependencies, and troubleshoot failed runs.</p><a href="#lab" data-demo="dag">Explore a sample pipeline ↑</a></details>
+<details><summary>Backend JavaScript</summary><p>I write server-side JavaScript to handle API requests, validate incoming data, and return useful results to web applications.</p></details>
+<details><summary>DevOps</summary><p>I automate builds and deployments and monitor services after a release. When a job fails, I use logs to trace what went wrong.</p></details>
+<details><summary>Agentic AI</summary><p>I explore how agents break down goals, choose tools, and verify their answers against the data they retrieve. The playground shows how a change in the question changes the tool an agent selects.</p><a href="#lab" data-demo="agent">Try the agent demo ↑</a></details>
+<details><summary>Full-stack web development</summary><p>2023–2024 · I worked with HTML, CSS, and JavaScript to build web interfaces, including an Amazon storefront clone.</p></details>
+<details><summary>C &amp; C++ problem solving</summary><p>2022–2024 · I practiced algorithms and data structures in C and C++ on LeetCode.</p><a href="new.html">Coding profiles ↗</a></details>
+</section>
+<section id="projects">
+<h2>Selected projects<span>.</span></h2>
+<div class="projects">
+<a href="https://github.com/gautamjh/image-captioning"><small>Jupyter Notebook</small><h3>Image captioning ↗</h3><p>Exploring how to generate a text description from an image.</p></a>
+<a href="https://github.com/gautamjh/Adoptable-Allies"><small>JavaScript</small><h3>Adoptable Allies ↗</h3><p>A website for people looking to adopt a pet.</p></a>
+<a href="https://github.com/gautamjh/AmazonClone"><small>Web development</small><h3>Amazon clone ↗</h3><p>A storefront project recreating Amazon’s shopping interface.</p></a>
+</div>
+</section>
+</main>
+<footer>© Gautam Kumar Jha<a href="https://github.com/gautamjh">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
